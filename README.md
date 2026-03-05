@@ -3,13 +3,13 @@
 
 ---
 
-## 🔥 À propos de moi
+## 🔥 ___À propos de moi___
 
-- 🎯 Actuellement focus sur : **RINGODUSTRY**
-- 📚 En train d'apprendre : **Csharp**
-- 🛠️ Stack principale : ** React, Node, Python, etc**
-- 🧩 J’aime résoudre : **des bugs simples**
-- ⚡ Fun fact : Je suis pas en école de développement
+- 🎯 ***Actuellement focus sur*** : **RINGODUSTRY**
+- 📚 ***En train d'apprendre*** : **Csharp**
+- 🛠️ ***Stack principale*** : **React, Node, Python, etc**
+- 🧩 ***J’aime résoudre*** : **des bugs simples**
+- ⚡ ***Fun fact*** : **Je suis pas en école de développement**
 
 ---
 
