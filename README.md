@@ -1,4 +1,4 @@
-<h1 align="center">👋 Ringo pour vous servir </h1>
+<h1 align="center">🕵️ Ringo pour vous servir </h1>
 <h3 align="center">🚀 <Ton rôle> | 💻 <Ta spécialité> | 🧠 Génie du computer</h3>
 
 ---
