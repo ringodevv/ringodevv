@@ -1,5 +1,5 @@
 <h1 align="center">🕵️ Ringo is watching </h1>
-<h3 align="center">🚀 Ton rôle | 💻 Ta spécialité | 🧠 Génie du computer</h3>
+<h3 align="center">🚀 18 ans | 💻 Touche à tout | 🧠 Génie du computer</h3>
 
 ---
 
