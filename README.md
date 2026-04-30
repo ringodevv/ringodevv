@@ -6,7 +6,8 @@
 ![Texte alternatif](https://goopics.net/i/4ljt4v)
 
 
-## 🔥 ___À propos de moi___
+<img src="[lien_de_ton_image.png](https://goopics.net/i/4ljt4v)" alt="Logo" width="500" />
+
 
 - 🎯 ***Actuellement focus sur*** : **RINGODUSTRY**
 - 📚 ***En train d'apprendre*** : **Csharp**
