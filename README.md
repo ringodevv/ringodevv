@@ -3,6 +3,9 @@
 
 ---
 
+![Texte alternatif](https://goopics.net/i/4ljt4v)
+
+
 ## 🔥 ___À propos de moi___
 
 - 🎯 ***Actuellement focus sur*** : **RINGODUSTRY**
