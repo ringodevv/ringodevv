@@ -4,7 +4,7 @@
 ---
 
 <p align="center">
-  <img src="https://goopics.net/i/4ljt4v" alt="Ringo" width="500" />
+  <img src="https://cdn.discordapp.com/attachments/1255373614417444965/1499555601204904046/ringostudio.png.jpg?ex=69f5397b&is=69f3e7fb&hm=1dd38f1b686a2d5452ae09c39ce1cdd33e4535d4b5761a6a76016ac2f990bde0&" alt="Ringo" width="500" />
 </p>
 
 ## 🔥 ___À propos de moi___
