@@ -1,13 +1,13 @@
 <h1 align="center">🕵️ Ringo is watching </h1>
-<h3 align="center">🚀 <Ton rôle> | 💻 <Ta spécialité> | 🧠 Génie du computer</h3>
+<h3 align="center">🚀 Ton rôle | 💻 Ta spécialité | 🧠 Génie du computer</h3>
 
 ---
 
-![Texte alternatif](https://goopics.net/i/4ljt4v)
+<p align="center">
+  <img src="https://goopics.net/i/4ljt4v" alt="Ringo" width="500" />
+</p>
 
-
-<img src="[lien_de_ton_image.png](https://goopics.net/i/4ljt4v)" alt="Logo" width="500" />
-
+## 🔥 ___À propos de moi___
 
 - 🎯 ***Actuellement focus sur*** : **RINGODUSTRY**
 - 📚 ***En train d'apprendre*** : **Csharp**
@@ -25,3 +25,5 @@
 🗄️ Database   : <MongoDB / PostgreSQL / etc>
 ☁️ DevOps     : <Docker / AWS / etc>
 🧠 Autres      : <Git / Linux / Figma / etc>
+
+```
